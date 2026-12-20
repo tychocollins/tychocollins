@@ -9,7 +9,7 @@
 ![Google Cloud](https://img.shields.io/badge/GOOGLE_CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
 
-I build AI agents that people rely on for real decisions: grounded in sources, tested against real outcomes, and running in production.
+I build AI agents that people rely on for real decisions, thoroughly tested and running in production.
 
 Anthropic Claude Partner · Google for Startups Cloud Program · Fluent in Mandarin
 
